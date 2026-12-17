@@ -1,0 +1,95 @@
+﻿<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f0e0c">
+<meta name="description" content="The Corner · Adapazarı. Köşe konumda café ve 8 adet 3+1 daire. Tasarım ve görselleştirme: Pador Design.">
+<title>The Corner · Pador Design</title>
+<meta name="claude:search" content="Interactive sales presentation of The Corner, a corner residential building with a ground-floor café. Swipe between facade angles with animated video transitions, tap floors to open plans, and view rooms in 360 degrees. Dark warm theme with gold accents, mobile-first, like a real estate showroom app.">
+
+<link rel="icon" href="media/logo/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Jost:wght@300;400;500&display=swap">
+  <script type="module" crossorigin src="./assets/index-CNXFikyt.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BUa3wiAh.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-geri" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-sag" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-yukari" viewBox="0 0 24 24"><path d="M5 15l7-7 7 7"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+  <symbol id="i-kapat" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-jiro" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M3 9a9 9 0 0 0 0 6M21 9a9 9 0 0 1 0 6"/></symbol>
+  <symbol id="i-konum" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-tam" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol>
+  <symbol id="i-bina" viewBox="0 0 24 24"><path d="M5 21V6l7-3 7 3v15M9 9h1M14 9h1M9 13h1M14 13h1M10 21v-4h4v4"/></symbol>
+  <symbol id="i-liste" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6l.01 0M4 12l.01 0M4 18l.01 0"/></symbol>
+  <symbol id="i-kafe" viewBox="0 0 24 24"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9zM17 11h1.5a2.5 2.5 0 0 1 0 5H17M8 3v3M12 3v3"/></symbol>
+</svg>
+
+<div id="app">
+  <div id="amb" aria-hidden="true"></div>
+
+  <main id="sahne" aria-label="Proje görseli">
+    <div id="kutu">
+      <div id="ic">
+        <img id="foto" alt="" draggable="false">
+        <div id="vidler" aria-hidden="true"></div>
+        <svg id="hot" viewBox="0 0 100 100" preserveAspectRatio="none"></svg>
+        <div id="pinler"></div>
+      </div>
+      <div id="yukleme" aria-hidden="true"></div>
+      <div id="yonler"></div>
+      <div id="katSec" role="group" aria-label="Kat seçimi"></div>
+    </div>
+  </main>
+
+  <header class="ust">
+    <button id="geri" class="ikon" hidden aria-label="Geri"><svg><use href="#i-geri"/></svg></button>
+    <div class="marka"><span class="ad">THE CORNER</span><span class="alt">Adapazarı · Sakarya</span></div>
+    <button id="menuBtn" class="ikon" aria-label="Menü" aria-expanded="false" aria-controls="menu"><svg><use href="#i-menu"/></svg></button>
+  </header>
+
+  <div id="baslik" aria-live="polite"></div>
+  <nav id="alt" class="alt-bar" aria-label="Görünümler"></nav>
+
+  <footer class="imza">
+    <img class="tam" src="media/logo/pador-beyaz.png" alt="Pador Design">
+    <span class="yatay"><img src="media/logo/pador-simge.png" alt="">PADOR DESIGN</span>
+  </footer>
+
+  <div id="menu" class="menu" role="dialog" aria-modal="true" aria-label="Menü" hidden>
+    <button id="menuKapat" class="ikon menu-x" aria-label="Menüyü kapat"><svg><use href="#i-kapat"/></svg></button>
+    <div class="menu-ic">
+      <h2>THE CORNER</h2>
+      <p class="kunye">Adapazarı · Sakarya<br>Zemin kat café · 4 kat · 8 daire<br>Her daire 3+1 · 130 m² brüt</p>
+      <div class="menu-btn" id="menuListe"></div>
+      <div class="tasarim"><img src="media/logo/pador-beyaz.png" alt="Pador Design"><span>Tasarım ve görselleştirme</span></div>
+    </div>
+  </div>
+
+  <div id="pano" role="dialog" aria-label="360 derece görünüm" hidden>
+    <div id="psv"></div>
+    <div class="pano-ust">
+      <button id="panoKapat" class="ikon" aria-label="360 görünümü kapat"><svg><use href="#i-geri"/></svg></button>
+      <span id="panoAd"></span>
+      <button id="jiro" class="ikon" hidden aria-label="Telefonu çevirerek bak" aria-pressed="false"><svg><use href="#i-jiro"/></svg></button>
+    </div>
+    <div class="pano-alt">
+      <div class="pano-ipucu">Sürükleyerek etrafa bakın</div>
+      <div id="panoOdalar"></div>
+    </div>
+  </div>
+
+
+  <div id="giris" aria-hidden="true">
+    <img src="media/logo/pador-simge.png" alt="" class="g-simge">
+    <div class="g-ad">THE CORNER</div>
+    <div class="g-alt">Pador Design sunar</div>
+    <div class="g-cizgi"><i></i></div>
+  </div>
+</div>
+</body>
+</html>
